@@ -1,0 +1,14 @@
+{
+    "name": "assessment-integration-sample",
+    "version": "1.0.0",
+    "description": "Sample app demonstrating Embedded UI integration with the Self-Assessment platform",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node --watch server.js"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.4",
+        "express": "^4.21.0"
+    }
+}
